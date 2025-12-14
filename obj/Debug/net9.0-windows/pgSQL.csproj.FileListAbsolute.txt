@@ -1,0 +1,128 @@
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\pgSQL.exe
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\pgSQL.deps.json
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\pgSQL.runtimeconfig.json
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\pgSQL.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\Npgsql.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.AssemblyReference.cache
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.Form1.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.GenerateResource.cache
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfoInputs.cache
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfo.cs
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.CoreCompileInputs.cache
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.Up2Date
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\refint\pgSQL.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.genruntimeconfig.cache
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\ref\pgSQL.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.LoginForm.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.AddUserForm.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.Properties.Resources.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.MainForm.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.ClientUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.TemplateUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.ActionUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.ObjectUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.LogUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.TreatyUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.TransactionUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.CommunicationTypeUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.HouseTypeUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.IncidentTypeUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.PatrolUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SearchUserControl.resources
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\ClosedXML.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\ClosedXML.Parser.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\ExcelNumberFormat.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\RBush.dll
+C:\Users\qure\Desktop\docs\2 course\УД\работы\pgSQL\bin\Debug\net9.0-windows\SixLabors.Fonts.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.exe
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.deps.json
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.runtimeconfig.json
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ClosedXML.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ClosedXML.Parser.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ExcelNumberFormat.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Npgsql.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\RBush.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\SixLabors.Fonts.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.AssemblyReference.cache
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AddUserForm.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.Form1.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.LoginForm.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.MainForm.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.Properties.Resources.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.LogUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SearchUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.TemplateUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.GenerateResource.cache
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfoInputs.cache
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfo.cs
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.CoreCompileInputs.cache
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.Up2Date
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\refint\pgSQL.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.genruntimeconfig.cache
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\ref\pgSQL.dll
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.PersonUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.AttestationUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.GroupUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SpecialtyUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SubjectUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.AttendanceUserControl.resources
+C:\Users\qure\Desktop\docs\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.InfoForm.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.exe
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.deps.json
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.runtimeconfig.json
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ClosedXML.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ClosedXML.Parser.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\DocumentFormat.OpenXml.Framework.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\ExcelNumberFormat.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\Npgsql.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\RBush.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\bin\Debug\net9.0-windows\SixLabors.Fonts.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.AssemblyReference.cache
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AddUserForm.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.Form1.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.InfoForm.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.LoginForm.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.MainForm.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.Properties.Resources.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.AttendanceUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.AttestationUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.GroupUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.LogUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.PersonUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SearchUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SpecialtyUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.SubjectUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.TabForms.TemplateUserControl.resources
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.GenerateResource.cache
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfoInputs.cache
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.AssemblyInfo.cs
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.CoreCompileInputs.cache
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.csproj.Up2Date
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\refint\pgSQL.dll
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.pdb
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\pgSQL.genruntimeconfig.cache
+C:\Users\julia\OneDrive\Рабочий стол\курсач\Кибирев УД курсач\pgSQL\obj\Debug\net9.0-windows\ref\pgSQL.dll
